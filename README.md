@@ -1,2 +1,2 @@
-# a-bridge-chat
+# A-Briggin Chat
 A social platform
